@@ -93,7 +93,7 @@ Como resultado da sua consultoria, você precisará entregar um relatório conte
 ![](img/metrics.jpg)
 
 ## 8.0 Retornos Financeiros:
-Caso a empresa utilizasse um modelo aleatório de listagem de clientes, efetuando 20.000 ligações, a empresa teria vendido um total de 2453 contratos. Utilizando o modelo do projeto, com um ranqueamento de clientes por propensão de compra, do mais propenso para o menos propenso, com a mesma quantidade de ligações, a empresa fará uma venda total de 4607 contratos, tendo um lift total de 2154 vendas. Com uma margem operacional de $200.00 anual por contrato fechado, o projeto contribuiu com um total de: $430800.00 dolares para a empresa.
+Em simulação com 20 mil ligações entre 127 mil clientes, o modelo levaria a cerca de 6.900 vendas, contra 2.400 na escolha aleatória (2,8 vezes).
 ![](img/gain_curve.JPG)
 
 ## 9.0 Resultados e Conclusões:
@@ -111,13 +111,13 @@ Os canais mais utilizados apresentam médias de response bastante diferentes da 
 A média de idade entre os que não se interessam pelo produto é de 38 anos, e dos que se interessam é de 43 anos.
 
 ### 9.2 Qual a porcentagem de clientes interessados em adquirir um seguro de automóvel, o time de vendas conseguirá contatar fazendo 20.000 ligações?
-Recall at 20000ktop: 46.53%
+Cerca de 44% dos interessados.
 
 ### 9.3 E se a capacidade do time de vendas aumentar para 40.000 ligações, qual a porcentagem de clientes interessados em adquirir um seguro de automóvel o time de vendas conseguirá contatar?
-Recall at 40000ktop: 81.0%
+Pouco menos de 80% dos interessados.
 
 ### 9.4 Quantas ligações o time de vendas precisa fazer para contatar 80% dos clientes interessados em adquirir um seguro de automóvel?
-To achieve 80.0% of recall: 39371 will be needed
+Cerca de 40,4 mil ligações.
 
 ## 10.0 Sumário:
 * Id: identificador único do cliente.
